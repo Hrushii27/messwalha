@@ -1,0 +1,13 @@
+{
+    "name": "messwalha-root",
+    "version": "1.0.0",
+    "description": "Root orchestrator for MessWalha Heroku deployment",
+    "scripts": {
+        "start": "cd messwalha/server && node server.js",
+        "build": "cd messwalha-backend/frontend && npm install && npm run build",
+        "heroku-postbuild": "cd messwalha/server && npm install"
+    },
+    "engines": {
+        "node": ">=18.x"
+    }
+}
